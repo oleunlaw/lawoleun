@@ -276,6 +276,21 @@
     .mobile-cta .kakao{background:#fee500;color:#191919;}
   }
 </style>
+<!-- GA4 (2026-12-10, 유튜브 채널 링크 UTM 추적) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPHBLJSZ7F"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DPHBLJSZ7F');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.getAttribute('href');
+  var name = h.indexOf('tel:') === 0 ? 'click_call' : (h.indexOf('pf.kakao.com') > -1 ? 'click_kakao' : '');
+  if (name) gtag('event', name, { site: location.pathname.split('/')[1] || '', transport_type: 'beacon' });
+});
+</script>
 </head>
 <body>
 
@@ -309,8 +324,8 @@
     <h1>경찰의 수사 방향과 태도가<br>혐의 유무를 결정합니다.</h1>
     <p class="hero-sub"><strong>법무법인 ‘오른’</strong>이 피해자의 사실관계와 증거를 정리하고, 수사기관이 사건의 핵심을 놓치지 않도록 <strong>‘옳은’ 수사 방향</strong>을 제시합니다.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="tel:010-3583-4544">변호사 직통 무료 상담 010-3583-4544</a>
-      <a class="btn btn-ghost" href="https://pf.kakao.com/_lVxkmM" target="_blank" rel="noopener">카카오톡 상담</a>
+      <a class="btn btn-primary" href="tel:010-3583-4544">변호사 직통 상담 010-3583-4544</a>
+      <a class="btn btn-ghost" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener">카카오톡 상담</a>
     </div>
     <div class="hero-proof" aria-label="주요 업무 범위">
       <span>사건 분석</span><span>고소장·의견서 작성</span><span>피해자 조사 동행</span>
@@ -510,13 +525,13 @@
       <ul class="contact-list">
         <li><span>주소</span><div>서울 서초구 서초대로 339 성산빌딩 4층</div></li>
         <li><span>변호사 직통</span><a href="tel:010-3583-4544">010-3583-4544</a></li>
-        <li><span>카카오톡 상담</span><a href="https://pf.kakao.com/_lVxkmM" target="_blank" rel="noopener">pf.kakao.com/_lVxkmM</a></li>
+        <li><span>카카오톡 상담</span><a href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener">pf.kakao.com/_vYxceX/chat</a></li>
       </ul>
       <div class="contact-panel">
         <h3>사건의 핵심부터 함께 정리하겠습니다</h3>
         <p>어떤 피해를 입으셨는지, 언제 어떤 일이 있었는지만 말씀해 주십시오. 사실관계와 증거, 필요한 수사 방향은 변호사가 법률적으로 정리하겠습니다.</p>
         <a class="btn btn-primary" href="tel:010-3583-4544">전화로 상담 문의</a>
-        <a class="btn btn-kakao" href="https://pf.kakao.com/_lVxkmM" target="_blank" rel="noopener">카카오톡으로 상담 문의</a>
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener">카카오톡으로 상담 문의</a>
         <p class="contact-note">상담 내용은 변호사의 비밀유지 의무에 따라 신중하게 다룹니다.</p>
       </div>
     </div>
@@ -525,7 +540,7 @@
 
 <div class="mobile-cta" aria-label="빠른 상담">
   <a class="call" href="tel:010-3583-4544">전화 상담</a>
-  <a class="kakao" href="https://pf.kakao.com/_lVxkmM" target="_blank" rel="noopener">카카오톡 상담</a>
+  <a class="kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener">카카오톡 상담</a>
 </div>
 
 <footer>
